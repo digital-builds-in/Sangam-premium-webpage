@@ -12,6 +12,10 @@ Contact page for Rohit Prakash Sharma's accounting and tax services.
 - WhatsApp, call, email, Instagram and Google review links
 - Save contact button
 
+## Privacy
+
+The page has no forms, analytics or cookies. The contact buttons open WhatsApp, your phone, email or Instagram, which have their own privacy terms. Fonts load from Google Fonts.
+
 ## Run locally
 
 ```bash
